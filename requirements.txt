@@ -1,0 +1,5 @@
+# All scripts use only Python 3.8+ standard library
+
+# Optional dependencies (uncomment if needed)
+# psutil>=5.9.0
+# paramiko>=2.11.0
